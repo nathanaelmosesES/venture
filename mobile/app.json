@@ -1,0 +1,54 @@
+{
+  "expo": {
+    "name": "Yu Ngopi",
+    "slug": "yu-ngopi",
+    "version": "1.1.0",
+    "orientation": "landscape",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "backgroundColor": "#f6ecdd",
+    "ios": {
+      "supportsTablet": true,
+      "requireFullScreen": true,
+      "bundleIdentifier": "com.yungopi.app"
+    },
+    "android": {
+      "package": "com.yungopi.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#f6ecdd",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png"
+      }
+    },
+    "plugins": [
+      "expo-font",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash-icon.png",
+          "imageWidth": 220,
+          "backgroundColor": "#f6ecdd"
+        }
+      ],
+      "expo-sqlite",
+      "expo-sharing"
+    ],
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/e16523d5-17da-4d9b-88d2-e6164406453e",
+      "checkAutomatically": "NEVER",
+      "fallbackToCacheTimeout": 0
+    },
+    "extra": {
+      "eas": {
+        "projectId": "e16523d5-17da-4d9b-88d2-e6164406453e"
+      }
+    },
+    "platforms": [
+      "android",
+      "ios"
+    ]
+  }
+}

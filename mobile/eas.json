@@ -1,0 +1,19 @@
+{
+  "cli": {
+    "version": ">= 16.0.0",
+    "appVersionSource": "remote"
+  },
+  "build": {
+    "apk": {
+      "android": {
+        "buildType": "apk"
+      },
+      "env": {
+        "EXPO_PUBLIC_SUPABASE_URL": "https://afbftwtmtieisnuxdwqg.supabase.co",
+        "EXPO_PUBLIC_SUPABASE_ANON_KEY": "sb_publishable_BrqUTgWJHZazf_6uUK18uA__WKmrz6A"
+      },
+      "channel": "production",
+      "autoIncrement": true
+    }
+  }
+}
